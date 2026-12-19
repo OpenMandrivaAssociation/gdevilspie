@@ -5,7 +5,7 @@ Release:	3
 Epoch:		1
 License:	GPLv3+
 Group:		Graphical desktop/GNOME
-Url:		https://code.google.com/p/gdevilspie/
+Url:		https://github.com/mrsteve0924/gdevilspie/tree/python3-gtk3
 Source0:	%{name}-%{version}.tar.bz2
 BuildRequires:	pkgconfig(python)
 Requires:	devilspie
